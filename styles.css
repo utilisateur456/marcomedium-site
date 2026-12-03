@@ -1,11 +1,14 @@
 /* Marco Médium, socle graphique commun (2026) */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@font-face{font-family:'Marllong';src:url('assets/fonts/marllong/marllong.woff2') format('woff2'),url('assets/fonts/marllong/marllong.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
 
 :root{
   --ink:#040611;--ink-2:#090d23;--paper:#f1ede7;--gold:#d8a63c;--gold-2:#e3b75b;
   --ivory:#f7f3ec;--line:rgba(216,166,60,.48);--line-soft:rgba(216,166,60,.22);
   --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter','Helvetica Neue',Arial,sans-serif;--display:'Inter','SF Pro Display','Helvetica Neue',Arial,sans-serif;
+  --marllong:'Marllong','Cormorant Garamond',Georgia,serif;
 }
+.page-head h1,.section h2,.hero h1,.final h2{font-family:var(--marllong)!important;font-weight:400!important;letter-spacing:-.015em!important}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--sans);overflow-x:hidden}
