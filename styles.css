@@ -8,7 +8,8 @@
   --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter','Helvetica Neue',Arial,sans-serif;--display:'Inter','SF Pro Display','Helvetica Neue',Arial,sans-serif;
   --marllong:'Marllong','Cormorant Garamond',Georgia,serif;
 }
-.page-head h1,.section h2,.hero h1,.final h2{font-family:var(--marllong)!important;font-weight:400!important;letter-spacing:-.015em!important}
+.page-head h1,.section h2,.hero h1,.final h2,h3,.brand{font-family:var(--marllong)!important;font-weight:400!important;letter-spacing:-.015em!important}
+.brand{letter-spacing:.06em!important}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--sans);overflow-x:hidden}
