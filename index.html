@@ -100,21 +100,12 @@
     .site-footer{position:relative;z-index:2;background:#04050c;border-top:1px solid rgba(255,255,255,.1);padding:60px clamp(28px,7vw,130px) 25px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px}.site-footer h3{font:600 24px var(--serif);letter-spacing:.08em;margin:0 0 15px}.site-footer h3 span,.site-footer h4{color:var(--gold)}.site-footer p,.site-footer a{display:block;color:#dfd9cf;font-size:14px;line-height:1.75;text-decoration:none;margin:0}.site-footer a:hover{color:var(--gold)}.copyright{grid-column:1/-1;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#aaa399}
     html.js [data-reveal]{opacity:0;transform:translateY(42px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}html.js [data-reveal].visible{opacity:1;transform:none}.hero-copy{animation:intro .9s .15s both}@keyframes intro{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
     .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:0}.burger span{display:block;width:24px;height:1.5px;background:var(--ivory)}
+    .hero-widget{position:absolute;z-index:4;right:clamp(32px,12vw,240px);top:calc(50% + 47px);transform:translateY(-50%);width:min(400px,34vw)}
+    @media(max-width:1100px){.hero{min-height:0;padding-bottom:50px}.hero-widget{position:relative;right:auto;top:auto;transform:none;width:auto;max-width:420px;margin:44px 25px 0}}
     @media(max-width:1100px){.nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(4,6,17,.98);border-bottom:1px solid rgba(255,255,255,.12);padding:10px 0;z-index:20}.nav.open{display:flex}.nav a{padding:14px 24px;font-size:14px}.nav .nav-cta{margin:10px 24px;text-align:center}.burger{display:flex}.hero{min-height:860px}.hero-art{width:112vw;height:calc(100% - 75px);right:-37vw;object-position:right center;opacity:.7}.hero .video-bg{transform:translate(10%,7%) scale(1.5)}.hero-copy{width:auto;margin:115px 25px 0}.hero h1{font-size:clamp(42px,11vw,62px)}.phone-button{gap:11px;padding:17px}.phone-button .label{display:none}.phone-button .number,.phone-button .price{font-size:18px}.consult-cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:50px}.about-visual{height:570px}.review-grid{grid-template-columns:1fr}.site-footer{grid-template-columns:1fr 1fr}}
     @media(max-width:560px){.topbar{height:76px;padding:0 20px}.brand{font-size:19px}.hero{min-height:790px}.hero-copy{margin-top:88px}.hero-art{right:-51vw;width:142vw;opacity:.58}.hero h1{font-size:44px;line-height:.98}.eyebrow{font-size:10px}.phone-button{width:100%;justify-content:center;margin-top:34px}.phone-button .number,.phone-button .price{font-size:16px}.discover{margin-top:40px}.section{padding:82px 20px}.section h2{font-size:38px}.consult-cards,.offer-grid{grid-template-columns:1fr}.consult-card{min-height:290px}.mode-tabs{margin-top:33px}.about-visual{height:470px;min-height:0}.review{min-height:310px}.site-footer{grid-template-columns:1fr;gap:25px}.orbit.one{width:140vw;height:80vw}.orbit.two{width:160vw;height:70vw}.about-copy p,.final-copy p{font-size:16px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
     /* !important : le fondu doit survivre au réglage « animations réduites » du système */
-    #intro{position:fixed;inset:0;z-index:9999;background:#02030a;display:flex;align-items:center;justify-content:center;transition:opacity 1.5s cubic-bezier(.4,0,.2,1)!important}
-    #intro[hidden]{display:none}
-    #intro.fade{opacity:0;pointer-events:none}
-    #introVideo{width:100%;height:100%;object-fit:cover;transition:transform 1.9s cubic-bezier(.33,0,.15,1),filter 1.5s ease!important}
-    #intro.fade #introVideo{transform:scale(1.07);filter:blur(6px) brightness(.6)}
-    #intro.fade #introSkip{opacity:0;transition:opacity .4s ease}
-    /* la page apparaît en fondu sous l'intro plutôt que d'être révélée d'un coup */
-    .page.intro-hidden{opacity:0}
-    .page.intro-reveal{opacity:1;transition:opacity 1.6s cubic-bezier(.4,0,.2,1)!important}
-    #introSkip{position:absolute;right:clamp(18px,3vw,42px);bottom:clamp(18px,3vw,42px);border:1px solid rgba(247,243,236,.35);background:rgba(4,6,17,.4);color:rgba(247,243,236,.8);padding:11px 20px;font:600 11px var(--serif);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px);transition:.25s}
-    #introSkip:hover{border-color:var(--gold);color:var(--gold)}
     .mm-reveal{opacity:0;transform:translateY(26px);will-change:opacity,transform}
     .mm-soft .mm-reveal{transform:none}
     .mm-soft .mm-reveal.mm-in{transition:opacity .7s ease!important}
@@ -267,16 +258,12 @@
   </script>
 </head>
 <body>
-  <div id="intro" hidden>
-    <video id="introVideo" muted playsinline preload="auto" src="assets/serrure-intro.mp4"></video>
-    <button id="introSkip" type="button">Passer</button>
-  </div>
   <main class="page">
     <section class="hero" id="accueil">
-      <video class="video-bg hero-video" autoplay muted loop playsinline preload="auto"><source src="assets/marco-motion.mp4?v=3" type="video/mp4"></video>
       <div class="stars"></div><i class="orbit one"></i><i class="orbit two"></i>
       <header class="topbar"><a class="brand" href="#accueil">Marco <span>Médium</span><i class="live-dot" id="liveDot"></i></a><nav class="nav" aria-label="Navigation principale"><a href="horoscope.html">Horoscope</a><a href="numerologie.html">Numérologie</a><a href="oracle.html">Oracle</a><a href="reves.html">Rêves</a><a href="blog.html">Blog</a><a href="avis.html">Avis</a><a href="https://utilisateur456.github.io/maisonsiderale-site/" target="_blank" rel="noopener">Boutique</a><a class="nav-cta" href="#consultation">Consulter</a></nav><button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button></header>
       <div class="hero-copy"><span class="mm-status" id="heroStatus" style="margin-bottom:22px"><i></i><b>Disponible</b></span><p class="eyebrow">Voyance par téléphone en Suisse</p><h1>La clé de votre<br><span class="gold">avenir est ici.</span></h1><a class="phone-button" href="tel:0901212212" aria-label="Appeler Marco Médium au 0901 212 212"><span class="label">Appeler maintenant</span><span class="number">0901 212 212</span><span class="price">CHF 2.–/min</span></a><a class="discover" href="#modes">Marcomedium.com <b>↓</b></a></div>
+      <aside class="hero-widget" aria-label="Fiche de Marco"><div id="phonvox-widget"></div><script src="https://app.phonvox.com/w/46db27291ed360ae.js" async></script></aside>
     </section>
 
     <section class="section modes" id="modes">
@@ -504,70 +491,6 @@
       // gtag('event', 'conversion', { 'send_to': 'AW-11435134690/XXXXXXXXXXXXXXXX' });
     });
   </script>
-<script>
-(function intro(){
-  var el = document.getElementById('intro');
-  var v = document.getElementById('introVideo');
-  var skip = document.getElementById('introSkip');
-  var hero = document.querySelector('.hero-video');
-  function lancerHero(){
-    if (!hero) return;
-    try { hero.currentTime = 0; } catch(e){}
-    var ph = hero.play();
-    if (ph && ph.catch) ph.catch(function(){});
-  }
-
-  // une seule fois par session, et jamais si l'utilisateur préfère moins d'animations
-  var vue = sessionStorage.getItem('mm_intro') === '1';
-  if (vue) return;
-  if (hero) hero.pause();
-  sessionStorage.setItem('mm_intro', '1');
-  el.hidden = false;
-  document.documentElement.style.overflow = 'hidden';
-  var page = document.querySelector('.page');
-  if (page) page.classList.add('intro-hidden');
-  var fini = false;
-  function terminer(){
-    if (fini) return;
-    fini = true;
-    el.classList.add('fade');
-    document.documentElement.style.overflow = '';
-    lancerHero();
-    document.dispatchEvent(new Event('mm-intro-done'));
-    if (page) {
-      // le fondu de la page démarre pendant celui de l'intro : les deux se croisent
-      requestAnimationFrame(function(){ page.classList.add('intro-reveal'); });
-      setTimeout(function(){ page.classList.remove('intro-hidden', 'intro-reveal'); }, 2200);
-    }
-    setTimeout(function(){ el.hidden = true; }, 1600);
-  }
-  skip.addEventListener('click', terminer);
-  // on enchaîne un peu avant la dernière image, pour un croisement et non une coupure
-  v.addEventListener('timeupdate', function(){
-    if (v.duration && v.duration - v.currentTime <= 1.3) terminer();
-  });
-  v.addEventListener('ended', terminer);
-  v.addEventListener('error', terminer);
-  v.addEventListener('stalled', function(){ if (v.currentTime > 1) terminer(); });
-  setTimeout(terminer, 15000); // filet de sécurité
-  var lectureLancee = false;
-  function jouer(){
-    // The load event and fallback can both fire on desktop.
-    // Never restart the intro after playback has started.
-    if (lectureLancee) return;
-    lectureLancee = true;
-    // Évite les toutes premières images noires de l'introduction.
-    try { v.currentTime = 0.1; } catch(e){}
-    var p = v.play();
-    if (p && p.catch) p.catch(terminer);
-  }
-  if (v.readyState >= 3) jouer();
-  else {
-    v.addEventListener('canplaythrough', jouer, { once: true });
-    setTimeout(jouer, 1200); // on ne fait pas attendre plus longtemps
-  }
-})();
-</script>
   <script src="assets/oaiq-track.js"></script>
 </body>
 </html>
