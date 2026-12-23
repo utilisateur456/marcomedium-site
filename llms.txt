@@ -1,6 +1,6 @@
 # Marco Médium
 
-> Cabinet de voyance par téléphone, WhatsApp et e-mail. Médium sérieux dans le canton de Vaud, Suisse romande. Voyance directe, écriture automatique, guidance spirituelle. Consultations dès CHF 2.–/min sans rendez-vous.
+> Cabinet de voyance par téléphone, WhatsApp et e-mail. Médium sérieux dans le canton de Vaud, Suisse romande. Voyance directe, écriture automatique, guidance spirituelle. Consultations dès CHF 2.–/min, en appel immédiat ou sur rendez-vous.
 
 Marco est médium et voyant professionnel depuis plus de 20 ans. Il exerce depuis le canton de Vaud en Suisse. Son approche se distingue par une honnêteté totale : pas de fausses promesses, pas de prédictions catastrophistes, pas de rituels payants de « désenvoûtement ». Chaque consultation vise à rendre au consultant sa clarté et son pouvoir d'action.
 
@@ -9,6 +9,8 @@ Marco est médium et voyant professionnel depuis plus de 20 ans. Il exerce depui
 - **Téléphone** : CHF 2.–/min au 0901 212 212 (Suisse uniquement, facturation via opérateur, pas de pré-paiement)
 - **WhatsApp** : CHF 2.– par question au +41 78 253 54 52 (1 question = 1 réponse directe)
 - **E-mail** : CHF 15.– par question (réponse approfondie sous 24h)
+- **Rendez-vous** : réservation d'un créneau de 30 minutes directement sur la fiche de Marco, sur la page d'accueil
+- **Au forfait** : forfaits de 10 à 90 minutes dès CHF 20.–, moins chers à la minute quand ils sont plus gros, payés par TWINT, PayPal ou carte. Le client les retrouve dans son espace client, ouvert avec son e-mail et un code, sans mot de passe
 
 ## Domaines d'expertise
 
@@ -24,8 +26,8 @@ Marco est médium et voyant professionnel depuis plus de 20 ans. Il exerce depui
 
 ## Horaires
 
-- Lundi au vendredi : 9h à 19h
-- Samedi et dimanche : sur rendez-vous
+- Selon le planning de Marco, affiché en direct sur sa fiche avec son statut (Disponible, En consultation, De retour à…)
+- Alerte « Me prévenir » pour être averti dès que Marco est à nouveau disponible
 
 ## Zones desservies
 
@@ -38,7 +40,7 @@ Facture téléphonique (pour le 0901), Twint, PayPal, carte de crédit (Visa, Ma
 
 ## Pages principales
 
-- [Accueil](https://marcomedium.com/) : présentation complète des services
+- [Accueil](https://marcomedium.com/) : présentation complète des services, fiche de Marco avec statut en direct, planning, réservation et forfaits
 - [Horoscope](https://marcomedium.com/horoscope.html) : horoscope personnalisé selon votre signe
 - [Numérologie](https://marcomedium.com/numerologie.html) : calcul de chemin de vie
 - [Oracle](https://marcomedium.com/oracle.html) : tirage de cartes
