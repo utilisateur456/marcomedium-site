@@ -1,7 +1,7 @@
-// Décor des fêtes : bandeau doré et fine neige d'or dans l'accueil. Actif du 1er décembre au 6 janvier, disparaît tout seul ensuite.
+// Décor des fêtes : bandeau doré et fine neige d'or dans l'accueil. Actif du 1er décembre au 3 janvier, disparaît tout seul ensuite.
 (function () {
   var d = new Date(), m = d.getMonth() + 1, j = d.getDate();
-  if (!(m === 12 || (m === 1 && j <= 6))) return;
+  if (!(m === 12 || (m === 1 && j <= 3))) return;   // disparaît le 4 janvier au matin
   var hero = document.querySelector('.hero'); if (!hero) return;
   var an = m === 12 ? d.getFullYear() + 1 : d.getFullYear();
   var css = document.createElement('style');
