@@ -6,9 +6,8 @@
   var an = m === 12 ? d.getFullYear() + 1 : d.getFullYear();
   var css = document.createElement('style');
   css.textContent =
-    '.fetes-band{display:inline-flex;align-items:center;gap:12px;margin:0 0 22px;padding:10px 20px;border:1px solid rgba(216,166,60,.6);border-radius:999px;' +
-    'font:600 13px var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:rgba(216,166,60,.1);' +
-    'box-shadow:0 0 22px rgba(216,166,60,.25),inset 0 0 12px rgba(216,166,60,.12)}' +
+    '.fetes-band{display:flex;align-items:center;gap:12px;margin:0 0 16px;' +
+    'font:600 13px var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-shadow:0 0 14px rgba(216,166,60,.45)}' +
     '.fetes-band i{font-style:normal;font-size:13px;opacity:.9}' +
     '.fetes-snow{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}' +
     '.fetes-snow span{position:absolute;top:-6%;opacity:0;animation:fetes-fall linear infinite;will-change:transform}' +
@@ -17,7 +16,7 @@
     '.fetes-snow .g{color:var(--gold);text-shadow:0 0 10px rgba(216,166,60,.9),0 0 22px rgba(216,166,60,.45);animation-name:fetes-fall,fetes-twinkle;animation-duration:var(--d),2.6s;animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite,infinite}' +
     '@keyframes fetes-fall{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}8%{opacity:var(--o)}92%{opacity:var(--o)}100%{transform:translate3d(var(--x),112vh,0) rotate(220deg);opacity:0}}' +
     '@keyframes fetes-twinkle{0%,100%{filter:brightness(1)}50%{filter:brightness(1.8)}}' +
-    '@media(max-width:560px){.fetes-band{font-size:10px;letter-spacing:.14em;gap:8px;padding:8px 14px;margin-bottom:18px}}' +
+    '@media(max-width:560px){.fetes-band{font-size:10px;letter-spacing:.14em;gap:8px;margin-bottom:14px}}' +
     '@media(prefers-reduced-motion:reduce){.fetes-snow span{animation:none;opacity:var(--o);top:var(--y)}}';
   document.head.appendChild(css);
 
