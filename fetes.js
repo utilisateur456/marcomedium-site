@@ -27,8 +27,8 @@
 
   var band = document.createElement('div');
   band.className = 'fetes-band'; band.setAttribute('role', 'note');
-  var msg = '✦ <b>Joyeuses fêtes</b> ✦ Merci pour ta confiance et ta fidélité cette année, chaque appel compte pour moi ✦ Je serai là en ' + an +
-    ', avec la même franchise et la même bienveillance ✦ Besoin de parler ? Prends rendez-vous sur ma fiche, ou touche « Me prévenir quand libre » : tu reçois un message dès que je suis disponible ✦ Belle année ' + an + ' ✦ Marco';
+  var msg = '✦ <b>Joyeuses fêtes</b> ✦ Merci pour votre confiance et votre fidélité cette année, chaque appel compte pour moi ✦ Je serai là en ' + an +
+    ', avec la même franchise et la même bienveillance ✦ Besoin de parler ? Prenez rendez-vous sur ma fiche, ou touchez « Me prévenir quand libre » : vous recevez un message dès que je suis disponible ✦ Belle année ' + an + ' ✦ Marco';
   band.innerHTML = '<div class="run"><span>' + msg + '</span><span aria-hidden="true">' + msg + '</span></div>';   // deux fois le texte : la boucle ne saute pas
   var top = hero.querySelector('.topbar');
   hero.insertBefore(band, top ? top.nextSibling : hero.firstChild);   // juste sous le menu, sur toute la largeur
