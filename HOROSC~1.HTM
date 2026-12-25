@@ -32,8 +32,6 @@
     .nav-logo{text-decoration:none;display:flex;align-items:center;gap:10px;}
     .nav-logo-img{height:90px;width:auto;max-width:220px;object-fit:contain;filter:drop-shadow(0 0 12px rgba(201,168,76,0.45));transition:filter .3s;}
     .nav-logo:hover .nav-logo-img{filter:drop-shadow(0 0 20px rgba(201,168,76,0.7));}
-    .live-dot{width:8px;height:8px;border-radius:50%;background:#34D399;box-shadow:0 0 10px #34D399;animation:pulse 2s infinite;transition:background .4s,box-shadow .4s;}
-    .live-dot.busy{background:#F87171;box-shadow:0 0 10px #F87171;}
     .nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
     .nav-links a{font-family:'Inter',sans-serif;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text2);text-decoration:none;transition:color .3s;}
     .nav-links a:hover{color:var(--gold-light);}
@@ -154,7 +152,6 @@
 <nav id="nav">
   <a href="index.html" class="nav-logo">
     <img src="logo.png" alt="Marco Médium" class="nav-logo-img">
-    <span class="live-dot" id="liveDot"></span>
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="index.html">Accueil</a></li>
@@ -255,7 +252,6 @@ document.getElementById('navBurger').addEventListener('click',()=>document.getEl
 window.addEventListener('scroll',()=>{const s=window.scrollY+window.innerHeight,t=document.documentElement.scrollHeight;document.getElementById('scrollTop').classList.toggle('show',s>=t-200);});
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-(function(){const dot=document.getElementById('liveDot');if(dot&&localStorage.getItem('mm_status')==='busy')dot.classList.add('busy');})();
 const SIGNS=[{sym:'♈',name:'Bélier',dates:'21 mars – 19 avr',element:'Feu',planet:'Mars'},{sym:'♉',name:'Taureau',dates:'20 avr – 20 mai',element:'Terre',planet:'Vénus'},{sym:'♊',name:'Gémeaux',dates:'21 mai – 20 juin',element:'Air',planet:'Mercure'},{sym:'♋',name:'Cancer',dates:'21 juin – 22 juil',element:'Eau',planet:'Lune'},{sym:'♌',name:'Lion',dates:'23 juil – 22 août',element:'Feu',planet:'Soleil'},{sym:'♍',name:'Vierge',dates:'23 août – 22 sept',element:'Terre',planet:'Mercure'},{sym:'♎',name:'Balance',dates:'23 sept – 22 oct',element:'Air',planet:'Vénus'},{sym:'♏',name:'Scorpion',dates:'23 oct – 21 nov',element:'Eau',planet:'Pluton'},{sym:'♐',name:'Sagittaire',dates:'22 nov – 21 déc',element:'Feu',planet:'Jupiter'},{sym:'♑',name:'Capricorne',dates:'22 déc – 19 jan',element:'Terre',planet:'Saturne'},{sym:'♒',name:'Verseau',dates:'20 jan – 18 fév',element:'Air',planet:'Uranus'},{sym:'♓',name:'Poissons',dates:'19 fév – 20 mars',element:'Eau',planet:'Neptune'}];
 let selectedSign=null,selectedType='jour';
 const grid=document.getElementById('signsGrid');

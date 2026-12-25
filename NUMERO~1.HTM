@@ -25,8 +25,6 @@
     nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(180deg,rgba(6,4,15,0.9)0%,transparent 100%);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:all .4s;}
     nav.scrolled{border-color:var(--border);background:rgba(6,4,15,.97);}
     .nav-logo{font-family:'Cinzel',serif;font-size:1rem;font-weight:600;letter-spacing:.2em;color:var(--gold-light);text-decoration:none;display:flex;align-items:center;gap:10px;}
-    .live-dot{width:8px;height:8px;border-radius:50%;background:#34D399;box-shadow:0 0 10px #34D399;animation:pulse 2s infinite;transition:background .4s,box-shadow .4s;}
-    .live-dot.busy{background:#F87171;box-shadow:0 0 10px #F87171;}
     .nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
     .nav-links a{font-family:'Inter',sans-serif;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text2);text-decoration:none;transition:color .3s;}
     .nav-links a:hover{color:var(--gold-light);}.nav-links a.active{color:var(--gold);}
@@ -119,7 +117,6 @@
 <nav id="nav">
   <a href="index.html" class="nav-logo">
     <img src="logo.png" alt="Marco Médium" class="nav-logo-img">
-    <span class="live-dot"></span>
   </a>
   <ul class="nav-links">
     <li><a href="index.html">Accueil</a></li>
@@ -486,7 +483,7 @@ document.getElementById('btn-reset').addEventListener('click', function() {
   document.getElementById('main-form').scrollIntoView({behavior:'smooth'});
 });
 
-(function(){const dot=document.querySelector('.live-dot');if(!dot)return;if(localStorage.getItem('mm_status')==='busy'){dot.classList.add('busy');}})();
+
 </script>
 <!-- Suivi clic-appel (GA4 + Google Ads) -->
 <script>
